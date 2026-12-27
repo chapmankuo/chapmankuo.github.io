@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://chapmankuo.github.io/sitemap.xml
