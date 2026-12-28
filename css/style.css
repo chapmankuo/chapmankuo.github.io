@@ -345,7 +345,7 @@ html[data-lang="en"] .hero-title {
   display: grid;
   grid-template-columns: 150px 1fr;
   gap: 14px;
-  padding: 10px 0;
+  padding: 8px 0;
   border-bottom: 1px solid var(--line);
   font-size: 0.83rem;
   line-height: 1.5;
