@@ -23,7 +23,7 @@
       "hero.cred3Val": "博士論文獲文化部獎勵・世安美學論文獎得主",
       "hero.cred4Label": "典藏與保存專利",
       "hero.cred4Val": "2026 中華民國新型專利「文物穩定保存裝置」（專利字號：M690592）",
-      "hero.ctaWorks": "瀏覽五大創作系列",
+      "hero.ctaWorks": "瀏覽六大創作系列",
       "hero.ctaInquire": "國際典藏與畫廊代理洽詢",
       "ui.inspect2k": "2K 細節檢視",
       "sec.practiceIndex": "PRACTICE & LINEAGE",
@@ -32,7 +32,7 @@
       "practice.portraitSub": "1976 年生於高雄｜工作與生活於台灣｜文藻外語大學助理教授暨校史館館長",
       "practice.leadQuote": "「在高速鐵路駕駛艙的精準工業速度，與畫布、紙箱前孤獨的哲學凝視之間，郭家勳以極為罕見的生命跨度，為台灣當代藝術建立了一條兼具理論深度與物質張力的獨立系譜。」",
       "practice.p1": "郭家勳（生於 1976 年）是一位橫跨視覺藝術、建築都市研究、文化人類學與藝術理論的學者型藝術家。早年曾任高雄「駁二藝術特區」執行長（2004–2005），參與高雄國際鋼雕與貨櫃藝術節並代表南台灣出席柏林 ResArtis 全球藝術村年會；其後選擇進入台灣高鐵擔任長達十五年的列車駕駛（2007–2022），同時於國立臺南藝術大學攻讀並取得藝術創作理論博士學位（2021）。",
-      "practice.p2": "這段介於「高強度現代工業體系」與「深度人文批判研究」的雙重實踐，賦予其創作無可替代的真實感與思想密度。從拆解回收紙箱上的文藝復興式解剖素描（《資本論》與《祭壇畫》系列）、虛構田野調查與出土文物裝置（《索多瑪民族誌》系列），到直觀超驗與生態寓言繪畫（《超越經驗》與《巴別塔》系列），郭家勳始終圍繞著「資本異化」、「神聖結構」與「超驗感知」三大核心命題展開長期且系統性的創作研究。",
+      "practice.p2": "這段介於「高強度現代工業體系」與「深度人文批判研究」的雙重實踐，賦予其創作無可替代的真實感與思想密度。從剖析殖民資本與 AI 影像異化的青花水彩與錄像（《煉金術》系列）、拆解回收紙箱上的文藝復興式解剖素描（《資本論》與《祭壇畫》系列）、虛構田野調查與出土文物裝置（《索多瑪民族誌》系列），到直觀超驗與生態寓言繪畫（《超越經驗》與《巴別塔》系列），郭家勳始終圍繞著「資本異化」、「神聖結構」與「超驗感知」三大核心命題展開長期且系統性的創作研究。",
       "practice.p3": "其作品於 2015 年獲法國龐畢度藝術中心現代館首席策展人 Cécile Debray 親自評選頒授東京 Art Olympia 評審獎；學術論述先後榮獲世安美學論文獎及文化部博士論文獎勵，並於 2026 年取得「文物穩定保存裝置」新型專利。學術理論、策展、館長實務與獨特創作語言的多重匯流，使郭家勳成為具備長期收藏價值的亞洲當代藝術家。",
       "pillar.1Title": "理論與創作雙軌並進",
       "pillar.1Desc": "南藝大藝術創作理論博士論文獲文化部獎勵，並獲世安美學論文獎；每一系列創作皆對應嚴謹的人類學、藝術社會學與超驗美學論述，具備高度美術館策展可讀性。",
@@ -73,7 +73,7 @@
       "inq.optRep": "畫廊專屬代理與展覽合作 / Gallery Representation",
       "inq.optInst": "美術館展覽、學術演講與策展 / Institutional & Academic",
       "inq.fArtwork": "關注作品或系列（選填）",
-      "inq.phArtwork": "例如：CK-AP-01 祭壇畫・無題 I（可於作品集直接點選帶入）",
+      "inq.phArtwork": "例如：CK-AL-01 世界煉金術（可於作品集直接點選帶入）",
       "inq.fName": "您的姓名與稱謂 *",
       "inq.phName": "姓名 / 機構名稱",
       "inq.fEmail": "回覆信箱 *",
@@ -86,6 +86,8 @@
       "lb.inquire": "洽詢典藏此作",
       "filter.all": "全部作品",
       "work.hover": "高解析檢視",
+      "work.hoverVideo": "播放 4K 錄像",
+      "work.videoTag": "錄像 VIDEO",
       "pano.cta": "點擊放大全景 →",
       "zoom.in": "2× 放大細節",
       "zoom.out": "還原全圖",
@@ -108,7 +110,7 @@
       "hero.cred3Val": "Ministry of Culture Doctoral Dissertation Award · S-An Aesthetics Essay Award Laureate",
       "hero.cred4Label": "Conservation Patent",
       "hero.cred4Val": "2026 Taiwan Utility Patent No. M690592 — Artifact Stabilization & Conservation Apparatus",
-      "hero.ctaWorks": "Explore Selected Works",
+      "hero.ctaWorks": "Explore Six Curated Series",
       "hero.ctaInquire": "Acquisition & Representation",
       "ui.inspect2k": "Inspect 2K Detail",
       "sec.practiceIndex": "PRACTICE & LINEAGE",
@@ -117,7 +119,7 @@
       "practice.portraitSub": "b. 1976, Kaohsiung · Lives and works in Taiwan · Assistant Professor & University History Museum Director, Wenzao Ursuline University",
       "practice.leadQuote": "“Between the disciplined velocity of a high-speed train cockpit and the solitary contemplation of cardboard, charcoal, and canvas, Chapman Kuo has forged an unmistakable lineage in Taiwanese contemporary art—uniting scholarly rigor with raw material tension.”",
       "practice.p1": "Born in Kaohsiung in 1976, Chapman Kuo is a scholar-artist whose practice bridges visual art, urban architecture, cultural anthropology, and aesthetic theory. Early in his career, he served as Executive Director of The Pier-2 Art Center (2004–2005), organizing major international sculpture and container art festivals and representing southern Taiwan at the ResArtis global residency conference in Berlin. In a remarkable cross-disciplinary turn, he piloted Taiwan High Speed Rail trains for fifteen years (2007–2022) while completing his Ph.D. in Art Creation and Theory at Tainan National University of the Arts (2021).",
-      "practice.p2": "This sustained dialogue between high-precision industrial infrastructure and critical humanities infuses his work with rare philosophical gravity. Across five cohesive bodies of work—monumental charcoal anatomy inscribed onto discarded shipping cartons (Das Kapital, Altarpiece), speculative archaeological field plates and tomb excavations (Ethnography of Sodom), and visceral architectural abstractions (Transcending Experience, Tower of Babel)—Kuo systematically investigates commodity alienation, the archaeology of the sacred, and transcendental perception.",
+      "practice.p2": "This sustained dialogue between high-precision industrial infrastructure and critical humanities infuses his work with rare philosophical gravity. Across six cohesive bodies of work—Delft-blue watercolor and 4K video allegories of colonial capital and algorithmic alienation (Alchemy), monumental charcoal anatomy inscribed onto discarded shipping cartons (Das Kapital, Altarpiece), speculative archaeological field plates and tomb excavations (Ethnography of Sodom), and visceral architectural abstractions (Transcending Experience, Tower of Babel)—Kuo systematically investigates commodity alienation, the archaeology of the sacred, and transcendental perception.",
       "practice.p3": "In 2015, Kuo received the Cécile Debray Jury Award at Art Olympia Tokyo, personally selected by Cécile Debray, Chief Curator at Centre Pompidou, Paris. His critical essays have earned the S-An Aesthetics Essay Award and the Ministry of Culture Doctoral Dissertation Award, while his 2026 Utility Patent (M690592) advances museum-grade artifact conservation. Bringing together academic theory, curatorial and institutional museum practice, and a singular visual language, Kuo's oeuvre establishes enduring collecting value in contemporary Asian art.",
       "pillar.1Title": "Scholarly & Curatorial Rigor",
       "pillar.1Desc": "Ph.D. dissertation honored by Taiwan's Ministry of Culture and recipient of the S-An Aesthetics Award. Every series is anchored in original anthropological, sociological, and aesthetic theory.",
@@ -158,7 +160,7 @@
       "inq.optRep": "Exclusive Gallery Representation & Exhibition",
       "inq.optInst": "Museum Exhibition, Academic Lecture & Curating",
       "inq.fArtwork": "Artwork or Series of Interest (Optional)",
-      "inq.phArtwork": "e.g., CK-AP-01 Altarpiece — Untitled I",
+      "inq.phArtwork": "e.g., CK-AL-01 World Alchemy",
       "inq.fName": "Name & Affiliation *",
       "inq.phName": "Name / Gallery / Institution",
       "inq.fEmail": "Email Address *",
@@ -171,6 +173,8 @@
       "lb.inquire": "Inquire About This Work",
       "filter.all": "All Works",
       "work.hover": "Inspect 2K",
+      "work.hoverVideo": "Play Video",
+      "work.videoTag": "4K VIDEO",
       "pano.cta": "Expand Panorama →",
       "zoom.in": "2× Zoom",
       "zoom.out": "Fit Screen",
@@ -190,7 +194,7 @@
   let lbIndex = 0;
   let lbZoomed = false;
 
-  // Flatten all 53 artworks for quick lookup
+  // Flatten all artworks for quick lookup
   const allWorks = [];
   DATA.series.forEach((s) => {
     s.works.forEach((w) => {
@@ -378,10 +382,15 @@
         card.setAttribute("tabindex", "0");
         const cmEn = w.sizeCmEn || w.sizeCm;
         const sizeLabel = currentLang === "zh" ? w.sizeCm : (cmEn === w.sizeIn ? cmEn : `${cmEn} (${w.sizeIn})`);
+        const hoverLabel = w.isVideo ? t("work.hoverVideo") : t("work.hover");
+        const videoBadge = w.isVideo
+          ? `<span class="work-video-badge"><svg width="10" height="10" viewBox="0 0 12 12" aria-hidden="true"><polygon points="2,1 11,6 2,11"/></svg>${t("work.videoTag")}${w.duration ? " · " + w.duration : ""}</span>`
+          : "";
         card.innerHTML = `
           <div class="work-thumb-wrap">
             <img src="assets/thumbs/${w.img}" alt="${w.title[currentLang]}" loading="lazy" />
-            <span class="work-hover-badge">${t("work.hover")}</span>
+            ${videoBadge}
+            <span class="work-hover-badge">${hoverLabel}</span>
           </div>
           <div class="work-plaque">
             <div class="work-plaque-top">
@@ -493,6 +502,7 @@
      ======================================================================== */
   const lb = document.getElementById("lightbox");
   const lbImg = document.getElementById("lbImg");
+  const lbVideo = document.getElementById("lbVideo");
   const lbStage = document.getElementById("lbStage");
   const lbZoomBtn = document.getElementById("lbZoomBtn");
   const lbZoomLabel = document.getElementById("lbZoomLabel");
@@ -505,6 +515,7 @@
       return {
         type: "artwork",
         img: `assets/full/${w.img}`,
+        video: w.video || null,
         cat: w.catId,
         series: w.seriesTitle,
         title: w.title,
@@ -522,6 +533,7 @@
     lbItems = DATA.certificates.map((c, i) => ({
       type: "cert",
       img: `assets/full/${c.img}`,
+      video: null,
       cat: `ARCHIVE 0${i + 1}`,
       series: { zh: "榮譽證明文件", en: "Archival Certification" },
       title: c.title,
@@ -534,12 +546,33 @@
     document.body.style.overflow = "hidden";
   }
 
+  function resetLightboxVideo() {
+    if (!lbVideo) return;
+    lbVideo.pause();
+    lbVideo.removeAttribute("src");
+    lbVideo.load();
+    lbVideo.hidden = true;
+  }
+
   function showLightboxItem() {
     const item = lbItems[lbIndex];
     if (!item) return;
     setZoom(false);
-    lbImg.src = item.img;
-    lbImg.alt = item.title[currentLang];
+    resetLightboxVideo();
+    if (item.video && lbVideo) {
+      lbImg.hidden = true;
+      lbZoomBtn.style.display = "none";
+      lbStage.classList.add("is-video");
+      lbVideo.poster = item.img;
+      lbVideo.src = item.video;
+      lbVideo.hidden = false;
+    } else {
+      lbStage.classList.remove("is-video");
+      lbImg.hidden = false;
+      lbZoomBtn.style.display = "inline-flex";
+      lbImg.src = item.img;
+      lbImg.alt = item.title[currentLang];
+    }
     document.getElementById("lbCounter").textContent = `${String(lbIndex + 1).padStart(2, "0")} / ${String(lbItems.length).padStart(2, "0")}`;
     document.getElementById("lbCat").textContent = item.cat;
     document.getElementById("lbSeries").textContent = item.series[currentLang];
@@ -559,13 +592,17 @@
   }
 
   function closeLightbox() {
+    resetLightboxVideo();
     lb.hidden = true;
     document.body.style.overflow = "";
     setZoom(false);
   }
 
-  lbZoomBtn.addEventListener("click", () => setZoom(!lbZoomed));
+  lbZoomBtn.addEventListener("click", () => {
+    if (!lbStage.classList.contains("is-video")) setZoom(!lbZoomed);
+  });
   lbStage.addEventListener("click", (e) => {
+    if (lbStage.classList.contains("is-video")) return;
     if (e.target === lbImg || e.target === lbStage) setZoom(!lbZoomed);
   });
   document.getElementById("lbCloseBtn").addEventListener("click", closeLightbox);
@@ -594,7 +631,7 @@
     if (e.key === "Escape") closeLightbox();
     else if (e.key === "ArrowLeft") document.getElementById("lbPrevBtn").click();
     else if (e.key === "ArrowRight") document.getElementById("lbNextBtn").click();
-    else if (e.key.toLowerCase() === "z") setZoom(!lbZoomed);
+    else if (e.key.toLowerCase() === "z" && !lbStage.classList.contains("is-video")) setZoom(!lbZoomed);
   });
 
   /* ========================================================================

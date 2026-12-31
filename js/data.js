@@ -1,6 +1,6 @@
 /* ==========================================================================
    Chapman Kuo (郭家勳) — Bilingual Curatorial & Catalogue Raisonné Dataset
-   Source: 郭家勳學經歷簡介20261227.docx
+   Source: 郭家勳學經歷簡介20261227.docx & 《煉金術：從VOC、殖民資本到AI生成時代》
    ========================================================================== */
 
 window.SITE_DATA = {
@@ -20,6 +20,16 @@ window.SITE_DATA = {
   },
 
   heroSlides: [
+    {
+      img: "assets/full/alchemy-01.jpg",
+      catId: "CK-AL-01",
+      seriesId: "alchemy",
+      title: { zh: "世界煉金術：格網中的標本與暗影", en: "World Alchemy: Specimens and Shadows in the Grid" },
+      meta: {
+        zh: "透明水彩、無酸棉漿紙、冷蠟｜78.7 × 109.2 cm｜2026",
+        en: "Transparent watercolor and cold wax on acid-free cotton paper | 78.7 × 109.2 cm (31.0 × 43.0 in) | 2026"
+      }
+    },
     {
       img: "assets/full/image23.jpg",
       catId: "CK-AP-01",
@@ -74,8 +84,138 @@ window.SITE_DATA = {
 
   series: [
     {
-      id: "das-kapital",
+      id: "alchemy",
       roman: "I",
+      years: "2026",
+      title: {
+        zh: "煉金術：從VOC、殖民資本到AI生成時代",
+        en: "Alchemy: From VOC and Colonial Capital to the Age of Generative AI"
+      },
+      subtitle: {
+        zh: "荷屬東印度公司、殖民資本主義與 AI 生成影像的異化寓言",
+        en: "The VOC, Colonial Capitalism & Allegories of AI-Generated Alienation"
+      },
+      provenance: {
+        zh: "2026 最新創作系列｜透明水彩冷蠟紙本十件組暨 4K UHD 單頻道錄像",
+        en: "New Body of Work (2026) | Ten Watercolor & Cold-Wax Works on Paper and 4K UHD Single-Channel Video"
+      },
+      statement: {
+        zh: "《煉金術：從VOC、殖民資本到AI生成時代》系列作品以「煉金術」為核心隱喻，追溯近代全球資本主義與殖民主義的演變。1602年成立的荷屬東印度公司（VOC）與荷屬西印度公司（WIC），結合貿易、金融與軍事權力，將世界各地的土地、資源、勞動乃至生命，轉化為可計算、可交換的全球商品。這段歷史不僅伴隨暴力與掠奪，也在臺灣荷治時期（1624–1662）留下現代制度與殖民壓迫並存的複雜遺產。本系列作品擬仿AI生成藝術，透過運算重組資料時產生的錯置與異化影像，與四百年前殖民資本對世界的重新分類相呼應。最終，展覽邀請觀眾從臺灣的地緣位置出發，在文明與暴力、資本與人道之間思索：當資本將世界煉成商品、AI將世界煉成影像，人類是否仍能保有不被計算的價值？",
+        en: "Centered on the metaphor of alchemy, Alchemy: From VOC and Colonial Capital to the Age of Generative AI traces the evolution of modern global capitalism and colonialism. Founded in 1602, the Dutch East India Company (VOC) and the Dutch West India Company (WIC) merged trade, finance, and military power to transmute land, resources, labor, and human life across the globe into calculable, exchangeable commodities. Alongside violence and extraction, this history left a complex legacy of modern institutions and colonial subjugation during the Dutch era in Taiwan (1624–1662). Emulating the aesthetic of generative AI art, the series employs the visual dislocations and alienated forms produced by algorithmic recombination to echo colonial capital's reclassification of the world four centuries ago. Speaking from Taiwan's geopolitical vantage point between civilization and violence, capital and humanity, the series poses a pressing question: when capital refines the world into commodities and AI refines it into images, can humanity still preserve values that resist calculation?"
+      },
+      works: [
+        {
+          catId: "CK-AL-01",
+          img: "alchemy-01.jpg",
+          title: { zh: "世界煉金術：格網中的標本與暗影", en: "World Alchemy: Specimens and Shadows in the Grid" },
+          medium: { zh: "透明水彩、無酸棉漿紙、冷蠟", en: "Transparent watercolor and cold wax on acid-free cotton paper" },
+          sizeCm: "78.7 × 109.2 cm",
+          sizeIn: "31.0 × 43.0 in",
+          year: "2026"
+        },
+        {
+          catId: "CK-AL-02",
+          img: "alchemy-02.jpg",
+          title: { zh: "白帆下的偽銘文：跨洋物產與異化符碼", en: "Pseudo-Inscriptions Beneath White Sails: Transoceanic Commodities and Alienated Codes" },
+          medium: { zh: "透明水彩、無酸棉漿紙、冷蠟", en: "Transparent watercolor and cold wax on acid-free cotton paper" },
+          sizeCm: "53 × 75.8 cm",
+          sizeIn: "20.9 × 29.8 in",
+          year: "2026"
+        },
+        {
+          catId: "CK-AL-03",
+          img: "alchemy-03.jpg",
+          title: { zh: "熱蘭遮的雙面遺產：鹿、十字架與稅冊", en: "The Twofold Legacy of Zeelandia: Deer, Cross, and Tax Ledger" },
+          medium: { zh: "透明水彩、無酸棉漿紙、冷蠟", en: "Transparent watercolor and cold wax on acid-free cotton paper" },
+          sizeCm: "53 × 75.8 cm",
+          sizeIn: "20.9 × 29.8 in",
+          year: "2026"
+        },
+        {
+          catId: "CK-AL-04",
+          img: "alchemy-04.jpg",
+          title: { zh: "重組的生產線：從港埠、勞役到帝國盾徽", en: "Reassembled Production Line: From Port and Forced Labor to Imperial Escutcheon" },
+          medium: { zh: "透明水彩、無酸棉漿紙、冷蠟", en: "Transparent watercolor and cold wax on acid-free cotton paper" },
+          sizeCm: "39.4 × 54.6 cm",
+          sizeIn: "15.5 × 21.5 in",
+          year: "2026"
+        },
+        {
+          catId: "CK-AL-05",
+          img: "alchemy-05.jpg",
+          title: { zh: "資本的聖殿：層級、香料罐與棋子群像", en: "Temple of Capital: Hierarchy, Spice Jars, and Figures as Pawns" },
+          medium: { zh: "透明水彩、無酸棉漿紙、冷蠟", en: "Transparent watercolor and cold wax on acid-free cotton paper" },
+          sizeCm: "39.4 × 54.6 cm",
+          sizeIn: "15.5 × 21.5 in",
+          year: "2026"
+        },
+        {
+          catId: "CK-AL-06",
+          img: "alchemy-06.jpg",
+          title: { zh: "豐饒的異化：物產圖鑑與鹿角靈影", en: "Alienation of Abundance: Commodity Compendium and Antlered Apparition" },
+          medium: { zh: "透明水彩、無酸棉漿紙、冷蠟", en: "Transparent watercolor and cold wax on acid-free cotton paper" },
+          sizeCm: "39.4 × 54.6 cm",
+          sizeIn: "15.5 × 21.5 in",
+          year: "2026"
+        },
+        {
+          catId: "CK-AL-07",
+          img: "alchemy-07.jpg",
+          title: { zh: "VOC 之下的凝視：被重新定義的「人」", en: "Gaze Beneath the VOC: The Redefined \"Human\"" },
+          medium: { zh: "透明水彩、無酸棉漿紙、冷蠟", en: "Transparent watercolor and cold wax on acid-free cotton paper" },
+          sizeCm: "27.3 × 39.4 cm",
+          sizeIn: "10.7 × 15.5 in",
+          year: "2026"
+        },
+        {
+          catId: "CK-AL-08",
+          img: "alchemy-08.jpg",
+          title: { zh: "煉金坩堝：從青花盾徽到財富金字塔", en: "Alchemical Crucible: From Blue-and-White Crest to Pyramid of Wealth" },
+          medium: { zh: "透明水彩、無酸棉漿紙、冷蠟", en: "Transparent watercolor and cold wax on acid-free cotton paper" },
+          sizeCm: "27.3 × 39.4 cm",
+          sizeIn: "10.7 × 15.5 in",
+          year: "2026"
+        },
+        {
+          catId: "CK-AL-09",
+          img: "alchemy-09.jpg",
+          title: { zh: "星圖與貨架：岸邊的異化相遇", en: "Star Charts and Cargo Shelves: Alienated Encounter on the Shore" },
+          medium: { zh: "透明水彩、無酸棉漿紙、冷蠟", en: "Transparent watercolor and cold wax on acid-free cotton paper" },
+          sizeCm: "27.3 × 39.4 cm",
+          sizeIn: "10.7 × 15.5 in",
+          year: "2026"
+        },
+        {
+          catId: "CK-AL-10",
+          img: "alchemy-10.jpg",
+          title: { zh: "烏雲下的VOC立柱：界碑、鹿影與群像", en: "VOC Pillar Beneath Dark Clouds: Boundary Marker, Deer Silhouette, and Figures" },
+          medium: { zh: "透明水彩、無酸棉漿紙、冷蠟", en: "Transparent watercolor and cold wax on acid-free cotton paper" },
+          sizeCm: "27.3 × 39.4 cm",
+          sizeIn: "10.7 × 15.5 in",
+          year: "2026"
+        },
+        {
+          catId: "CK-AL-11",
+          img: "alchemy-11.jpg",
+          video: "assets/video/alchemy-11.mp4",
+          isVideo: true,
+          duration: "02:28",
+          title: { zh: "地獄新創秀：四百年前的濾鏡、假貨與 AI 雙身勞工", en: "Hell Startup Show: Four-Hundred-Year-Old Filters, Counterfeits, and AI Digital-Twin Laborers" },
+          medium: {
+            zh: "4K UHD 影片（3840×2564，30 fps，立體聲 192 kbps，總長 2 分 28 秒）",
+            en: "4K UHD single-channel video (3840×2564, 30 fps, stereo 192 kbps, 2 min 28 sec)"
+          },
+          sizeCm: "尺寸可隨場地變化調整",
+          sizeCmEn: "Dimensions variable",
+          sizeIn: "Dimensions variable",
+          year: "2026"
+        }
+      ]
+    },
+
+    {
+      id: "das-kapital",
+      roman: "II",
       years: "2017",
       title: { zh: "資本論系列", en: "Das Kapital" },
       subtitle: { zh: "商品的拜物教與當代肉體的工業化", en: "Commodity Fetishism & the Industrialized Body" },
@@ -201,7 +341,7 @@ window.SITE_DATA = {
 
     {
       id: "ethnography-of-sodom",
-      roman: "II",
+      roman: "III",
       years: "2013–2016",
       title: { zh: "索多瑪民族誌系列", en: "Ethnography of Sodom" },
       subtitle: { zh: "虛構田野調查、權力考古與文明異化", en: "Speculative Fieldwork, Imperial Archaeology & Civilizational Alienation" },
@@ -381,7 +521,7 @@ window.SITE_DATA = {
 
     {
       id: "altarpiece",
-      roman: "III",
+      roman: "IV",
       years: "2010–2016",
       title: { zh: "祭壇畫系列", en: "Altarpiece" },
       subtitle: { zh: "神聖性作為文明的阿基米德支點", en: "The Sacred as Civilization's Archimedean Fulcrum" },
@@ -465,7 +605,7 @@ window.SITE_DATA = {
 
     {
       id: "transcending-experience",
-      roman: "IV",
+      roman: "V",
       years: "2009–2016",
       title: { zh: "超越經驗系列", en: "Transcending Experience" },
       subtitle: { zh: "理性結構與直觀超驗感的繪畫辯證", en: "Dialectics of Rational Structure & Transcendental Intuition" },
@@ -600,7 +740,7 @@ window.SITE_DATA = {
 
     {
       id: "tower-of-babel",
-      roman: "V",
+      roman: "VI",
       years: "2015",
       title: { zh: "巴別塔系列", en: "Tower of Babel" },
       subtitle: { zh: "都市擴張、生態耗竭與現代性警世寓言", en: "Urban Hubris, Ecological Depletion & Modernity's Allegory" },
@@ -714,7 +854,7 @@ window.SITE_DATA = {
       year: "2015",
       title: { zh: "國立臺南藝術大學榮譽表揚狀", en: "Tainan National University of the Arts — Commendation" },
       note: {
-        zh: "表揚藝術創作理論研究所博士班榮獲東京 Art Olympia 國際大賽評審獎。",
+        zh: "表揚就讀藝術創作理論研究所博士班時榮獲東京 Art Olympia 國際大賽評審獎。",
         en: "University commendation honoring the doctoral candidate's Art Olympia international distinction."
       }
     }
