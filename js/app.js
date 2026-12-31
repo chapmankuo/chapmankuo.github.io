@@ -36,7 +36,7 @@
       "practice.p3": "其作品於 2015 年獲法國龐畢度藝術中心現代館首席策展人 Cécile Debray 親自評選頒授東京 Art Olympia 評審獎；學術論述先後榮獲世安美學論文獎及文化部博士論文獎勵，並於 2026 年取得「文物穩定保存裝置」新型專利。學術理論、策展、館長實務與獨特創作語言的多重匯流，使郭家勳成為具備長期收藏價值的亞洲當代藝術家。",
       "pillar.1Title": "理論與創作雙軌並進",
       "pillar.1Desc": "南藝大藝術創作理論博士論文獲文化部獎勵，並獲世安美學論文獎；每一系列創作皆對應嚴謹的人類學、藝術社會學與超驗美學論述，具備高度美術館策展可讀性。",
-      "pillar.2Title": "國際頂尖策展人背書",
+      "pillar.2Title": "國際頂尖策展人肯定",
       "pillar.2Desc": "獲巴黎龐畢度中心首席策展人 Cécile Debray 於東京 Art Olympia 親選評審獎，並曾於北京中央美術學院、東京、台北華山與高雄駁二等重要場域展出。",
       "pillar.3Title": "無可複製的生命與媒材語彙",
       "pillar.3Desc": "融合都市建築碩士訓練、駁二藝術特區執行長與十五年高鐵駕駛歷練，將工業物流紙箱、碳精筆、陶土與壓克力轉化為深具時代辨識度的當代寓言。",
@@ -54,7 +54,7 @@
       "cv.tabProjects": "計畫、策展與認證",
       "sec.recIndex": "INSTITUTIONAL VALIDATION",
       "sec.recTitle": "國際評審肯定與證明文件",
-      "sec.recLead": "可供美術館策展人、國際畫廊與收藏機構查核之原始得獎證書與評審文獻檔案（點擊可檢視高解析原件）。",
+      "sec.recLead": "可供美術館策展人、國際畫廊與收藏機構查核之得獎與評審紀錄。",
       "sec.inqIndex": "ACQUISITION & REPRESENTATION",
       "sec.inqTitle": "國際典藏、畫廊代理與學術洽詢",
       "inq.intro": "歡迎國際收藏家、美術館典藏委員會、頂級畫廊代理代表及學術策展機構聯繫。工作室提供完整作品清單（Catalogue Raisonné）、高解析度作品細節檔、親簽真跡保證書（Certificate of Authenticity）與國際美術館級防潮裝箱運送服務。",
@@ -121,7 +121,7 @@
       "practice.p3": "In 2015, Kuo received the Cécile Debray Jury Award at Art Olympia Tokyo, personally selected by Cécile Debray, Chief Curator at Centre Pompidou, Paris. His critical essays have earned the S-An Aesthetics Essay Award and the Ministry of Culture Doctoral Dissertation Award, while his 2026 Utility Patent (M690592) advances museum-grade artifact conservation. Bringing together academic theory, curatorial and institutional museum practice, and a singular visual language, Kuo's oeuvre establishes enduring collecting value in contemporary Asian art.",
       "pillar.1Title": "Scholarly & Curatorial Rigor",
       "pillar.1Desc": "Ph.D. dissertation honored by Taiwan's Ministry of Culture and recipient of the S-An Aesthetics Award. Every series is anchored in original anthropological, sociological, and aesthetic theory.",
-      "pillar.2Title": "International Museum Validation",
+      "pillar.2Title": "International Curatorial Recognition",
       "pillar.2Desc": "Laureate of the Cécile Debray Jury Award (Centre Pompidou curator) at Art Olympia Tokyo, with exhibitions at Central Academy of Fine Arts (Beijing), Tokyo, Taipei, and Kaohsiung.",
       "pillar.3Title": "Singular Material & Biographical Arc",
       "pillar.3Desc": "Synthesizing M.S. architectural training, Pier-2 Art Center leadership, and 15 years piloting 300 km/h high-speed trains into corrugated cardboard, charcoal, clay, and acrylic allegories.",
@@ -139,7 +139,7 @@
       "cv.tabProjects": "Grants & Leadership",
       "sec.recIndex": "INSTITUTIONAL VALIDATION",
       "sec.recTitle": "Honors & Archival Documentation",
-      "sec.recLead": "Verifiable original award certificates and international curatorial jury records for museums, galleries, and collectors. Click any document to inspect in full resolution.",
+      "sec.recLead": "Verifiable award distinctions and international curatorial jury records for museums, galleries, and collectors.",
       "sec.inqIndex": "ACQUISITION & REPRESENTATION",
       "sec.inqTitle": "Collector Inquiries & Gallery Representation",
       "inq.intro": "We welcome inquiries from international private collectors, museum acquisition committees, leading galleries exploring exclusive representation, and academic institutions. Complete high-resolution dossiers, signed Certificates of Authenticity, and museum-grade international fine art crating from Taiwan are available upon request.",
@@ -469,31 +469,21 @@
   });
 
   /* ========================================================================
-     CERTIFICATES & ARCHIVAL VALIDATION
+     CERTIFICATES & ARCHIVAL VALIDATION (TEXT-ONLY ARCHIVAL PLAQUES)
      ======================================================================== */
   function renderCertificates() {
     const grid = document.getElementById("certGrid");
     grid.innerHTML = "";
-    DATA.certificates.forEach((c, idx) => {
+    DATA.certificates.forEach((c) => {
       const card = document.createElement("article");
       card.className = "cert-card";
-      card.setAttribute("role", "button");
-      card.setAttribute("tabindex", "0");
       card.innerHTML = `
-        <div class="cert-thumb">
-          <img src="assets/thumbs/${c.img}" alt="${c.title[currentLang]}" loading="lazy" />
-        </div>
         <div class="cert-body">
           <span class="cert-year">${c.year}</span>
           <h3 class="cert-title">${c.title[currentLang]}</h3>
           <p class="cert-note">${c.note[currentLang]}</p>
         </div>
       `;
-      const openCert = () => openCertLightbox(idx);
-      card.addEventListener("click", openCert);
-      card.addEventListener("keydown", (e) => {
-        if (e.key === "Enter" || e.key === " ") { e.preventDefault(); openCert(); }
-      });
       grid.appendChild(card);
     });
   }

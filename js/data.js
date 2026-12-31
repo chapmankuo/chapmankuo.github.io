@@ -655,7 +655,6 @@ window.SITE_DATA = {
 
   certificates: [
     {
-      img: "image33.jpg",
       year: "2015",
       title: { zh: "東京 Art Olympia 國際藝術大賽 — Cécile Debray 評審獎", en: "Art Olympia 2015, Tokyo — Cécile Debray Jury Award" },
       note: {
@@ -664,7 +663,6 @@ window.SITE_DATA = {
       }
     },
     {
-      img: "image32.jpg",
       year: "2015",
       title: { zh: "評審簡介：法國龐畢度藝術中心策展人 Cécile Debray", en: "Juror Profile: Cécile Debray (Centre Pompidou, Paris)" },
       note: {
@@ -673,7 +671,6 @@ window.SITE_DATA = {
       }
     },
     {
-      img: "image35.jpg",
       year: "2017",
       title: { zh: "世安文教基金會 — 世安美學論文獎", en: "S-An Cultural Foundation — S-An Aesthetics Essay Award" },
       note: {
@@ -682,7 +679,6 @@ window.SITE_DATA = {
       }
     },
     {
-      img: "image34.jpg",
       year: "2017",
       title: { zh: "第十五屆桃源創作獎入選 —《資本論：商品的拜物教及其秘密》", en: "15th Taoyuan Creation Award — Das Kapital Series" },
       note: {
@@ -691,7 +687,6 @@ window.SITE_DATA = {
       }
     },
     {
-      img: "image36.jpg",
       year: "2016",
       title: { zh: "第十四屆桃源創作獎入選 —《索多瑪民族誌暨帝王誌》", en: "14th Taoyuan Creation Award — Ethnography of Sodom" },
       note: {
@@ -700,7 +695,6 @@ window.SITE_DATA = {
       }
     },
     {
-      img: "image43.jpg",
       year: "2015",
       title: { zh: "臺南美展西方媒材類入選", en: "2015 Tainan Fine Arts Exhibition — Judges' List Award" },
       note: {
@@ -709,7 +703,6 @@ window.SITE_DATA = {
       }
     },
     {
-      img: "image39.jpg",
       year: "2015",
       title: { zh: "新竹縣吳濁流文藝獎 — 現代詩類佳作", en: "Wu Zhuoliu Literary Award — Modern Poetry Merit" },
       note: {
@@ -718,7 +711,6 @@ window.SITE_DATA = {
       }
     },
     {
-      img: "image40.jpg",
       year: "2015",
       title: { zh: "國立臺南藝術大學榮譽表揚狀", en: "Tainan National University of the Arts — Commendation" },
       note: {
