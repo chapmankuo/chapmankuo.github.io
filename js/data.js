@@ -1,11 +1,11 @@
 /* ==========================================================================
-   Chapman Kuo (郭家勳) — Bilingual Curatorial & Catalogue Raisonné Dataset
+   Chapman Kuo (郭家勲) — Bilingual Curatorial & Catalogue Raisonné Dataset
    Source: 郭家勳學經歷簡介20261227.docx & 《煉金術：從VOC、殖民資本到AI生成時代》
    ========================================================================== */
 
 window.SITE_DATA = {
   artist: {
-    zhName: "郭家勳",
+    zhName: "郭家勲",
     enName: "Chapman Kuo",
     born: "1976",
     location: { zh: "高雄，台灣", en: "Kaohsiung, Taiwan" },
@@ -902,7 +902,7 @@ window.SITE_DATA = {
       { year: "2011", type: "Solo", zh: "個展「末日 0.99」，小小咖啡藝廊，高雄", en: "Apocalypse 0.99 (Solo Exhibition), Xiaoxiao Cafe Gallery, Kaohsiung" },
       { year: "2010", type: "Group", zh: "「PARADISE LOST」，華山 1914 文化創意產業園區，台北", en: "PARADISE LOST, Huashan 1914 Creative Park, Taipei" },
       { year: "2010", type: "Solo", zh: "個展「我從這裡開始」，馬里斯藝廊，高雄", en: "I Begin From Here (Solo Exhibition), Malis Gallery, Kaohsiung" },
-      { year: "2007", type: "Duo", zh: "雙人展「郭家勳 + 馬里斯」，河堤文化館，高雄", en: "Chapman Kuo + Malis (Two-Person Exhibition), Heti Cultural Hall, Kaohsiung" }
+      { year: "2007", type: "Duo", zh: "雙人展「郭家勲 + 馬里斯」，河堤文化館，高雄", en: "Chapman Kuo + Malis (Two-Person Exhibition), Heti Cultural Hall, Kaohsiung" }
     ],
 
     awardsAndPatents: [

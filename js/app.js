@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Chapman Kuo (郭家勳) — Interactive Bilingual Museum Application
+   Chapman Kuo (郭家勲) — Interactive Bilingual Museum Application
    ========================================================================== */
 
 (function () {
@@ -14,7 +14,7 @@
       "nav.recognition": "榮譽證明",
       "nav.inquire": "典藏洽詢",
       "hero.eyebrow": "當代藝術家・藝術創作理論博士・校史館館長",
-      "hero.subtitle": "在資本物流、神聖結構與超驗感知之間——以建築、人類學與批判理論構築當代視覺寓言。",
+      "hero.subtitle": "在資本異化、生成式AI運用及批判、神聖結構與超驗感知之間—以人類學、影像美學、後殖民與批判理論構築當代視覺寓言。",
       "hero.cred1Label": "國際美術館評審肯定",
       "hero.cred1Val": "東京 Art Olympia Cécile Debray 評審獎（法國龐畢度中心首席策展人評選）",
       "hero.cred2Label": "學術與機構職務",
@@ -28,12 +28,12 @@
       "ui.inspect2k": "2K 細節檢視",
       "sec.practiceIndex": "PRACTICE & LINEAGE",
       "sec.practiceTitle": "創作脈絡與學術定位",
-      "practice.portraitName": "郭家勳 Chapman Kuo",
+      "practice.portraitName": "郭家勲 Chapman Kuo",
       "practice.portraitSub": "1976 年生於高雄｜工作與生活於台灣｜文藻外語大學助理教授暨校史館館長",
-      "practice.leadQuote": "「在高速鐵路駕駛艙的精準工業速度，與畫布、紙箱前孤獨的哲學凝視之間，郭家勳以極為罕見的生命跨度，為台灣當代藝術建立了一條兼具理論深度與物質張力的獨立系譜。」",
-      "practice.p1": "郭家勳（生於 1976 年）是一位橫跨視覺藝術、建築都市研究、文化人類學與藝術理論的學者型藝術家。早年曾任高雄「駁二藝術特區」執行長（2004–2005），參與高雄國際鋼雕與貨櫃藝術節並代表南台灣出席柏林 ResArtis 全球藝術村年會；其後選擇進入台灣高鐵擔任長達十五年的列車駕駛（2007–2022），同時於國立臺南藝術大學攻讀並取得藝術創作理論博士學位（2021）。",
-      "practice.p2": "這段介於「高強度現代工業體系」與「深度人文批判研究」的雙重實踐，賦予其創作無可替代的真實感與思想密度。從剖析殖民資本與 AI 影像異化的青花水彩與錄像（《煉金術》系列）、拆解回收紙箱上的文藝復興式解剖素描（《資本論》與《祭壇畫》系列）、虛構田野調查與出土文物裝置（《索多瑪民族誌》系列），到直觀超驗與生態寓言繪畫（《超越經驗》與《巴別塔》系列），郭家勳始終圍繞著「資本異化」、「神聖結構」與「超驗感知」三大核心命題展開長期且系統性的創作研究。",
-      "practice.p3": "其作品於 2015 年獲法國龐畢度藝術中心現代館首席策展人 Cécile Debray 親自評選頒授東京 Art Olympia 評審獎；學術論述先後榮獲世安美學論文獎及文化部博士論文獎勵，並於 2026 年取得「文物穩定保存裝置」新型專利。學術理論、策展、館長實務與獨特創作語言的多重匯流，使郭家勳成為具備長期收藏價值的亞洲當代藝術家。",
+      "practice.leadQuote": "「在高速鐵路駕駛艙的精準工業速度，與畫布、紙箱前孤獨的哲學凝視之間，郭家勲以極為罕見的生命跨度，為台灣當代藝術建立了一條兼具理論深度與物質張力的獨立系譜。」",
+      "practice.p1": "郭家勲（生於 1976 年）是一位橫跨視覺藝術、建築都市研究、文化人類學與藝術理論的學者型藝術家。早年曾任高雄「駁二藝術特區」執行長（2004–2005），參與高雄國際鋼雕與貨櫃藝術節並代表南台灣出席柏林 ResArtis 全球藝術村年會；其後選擇進入台灣高鐵擔任長達十五年的列車駕駛（2007–2022），同時於國立臺南藝術大學攻讀並取得藝術創作理論博士學位（2021）。",
+      "practice.p2": "這段介於「高強度現代工業體系」與「深度人文批判研究」的雙重實踐，賦予其創作無可替代的真實感與思想密度。從剖析殖民資本與 AI 影像異化的青花水彩與錄像（《煉金術》系列）、拆解回收紙箱上的文藝復興式解剖素描（《資本論》與《祭壇畫》系列）、虛構田野調查與出土文物裝置（《索多瑪民族誌》系列），到直觀超驗與生態寓言繪畫（《超越經驗》與《巴別塔》系列），郭家勲始終圍繞著「資本異化」、「神聖結構」與「超驗感知」三大核心命題展開長期且系統性的創作研究。",
+      "practice.p3": "其作品於 2015 年獲法國龐畢度藝術中心現代館首席策展人 Cécile Debray 親自評選頒授東京 Art Olympia 評審獎；學術論述先後榮獲世安美學論文獎及文化部博士論文獎勵，並於 2026 年取得「文物穩定保存裝置」新型專利。學術理論、策展、館長實務與獨特創作語言的多重匯流，使郭家勲成為具備長期收藏價值的亞洲當代藝術家。",
       "pillar.1Title": "理論與創作雙軌並進",
       "pillar.1Desc": "南藝大藝術創作理論博士論文獲文化部獎勵，並獲世安美學論文獎；每一系列創作皆對應嚴謹的人類學、藝術社會學與超驗美學論述，具備高度美術館策展可讀性。",
       "pillar.2Title": "國際頂尖策展人肯定",
@@ -101,7 +101,7 @@
       "nav.recognition": "Recognition",
       "nav.inquire": "Inquire",
       "hero.eyebrow": "CONTEMPORARY ARTIST · PH.D. IN ART CREATION & THEORY · UNIVERSITY HISTORY MUSEUM DIRECTOR",
-      "hero.subtitle": "Between industrial velocity, sacred architecture, and transcendental perception—constructing contemporary visual allegories grounded in architecture, anthropology, and critical theory.",
+      "hero.subtitle": "Between capitalist alienation, generative AI practice and critique, sacred architecture, and transcendental perception—constructing contemporary visual allegories grounded in anthropology, visual aesthetics, postcolonialism, and critical theory.",
       "hero.cred1Label": "Museum Jury Distinction",
       "hero.cred1Val": "Art Olympia 2015 Cécile Debray Jury Award (Selected by Chief Curator, Centre Pompidou, Paris)",
       "hero.cred2Label": "Academic & Curatorial Roles",
@@ -115,7 +115,7 @@
       "ui.inspect2k": "Inspect 2K Detail",
       "sec.practiceIndex": "PRACTICE & LINEAGE",
       "sec.practiceTitle": "Artistic Practice & Institutional Standing",
-      "practice.portraitName": "Chapman Kuo (郭家勳)",
+      "practice.portraitName": "Chapman Kuo (郭家勲)",
       "practice.portraitSub": "b. 1976, Kaohsiung · Lives and works in Taiwan · Assistant Professor & University History Museum Director, Wenzao Ursuline University",
       "practice.leadQuote": "“Between the disciplined velocity of a high-speed train cockpit and the solitary contemplation of cardboard, charcoal, and canvas, Chapman Kuo has forged an unmistakable lineage in Taiwanese contemporary art—uniting scholarly rigor with raw material tension.”",
       "practice.p1": "Born in Kaohsiung in 1976, Chapman Kuo is a scholar-artist whose practice bridges visual art, urban architecture, cultural anthropology, and aesthetic theory. Early in his career, he served as Executive Director of The Pier-2 Art Center (2004–2005), organizing major international sculpture and container art festivals and representing southern Taiwan at the ResArtis global residency conference in Berlin. In a remarkable cross-disciplinary turn, he piloted Taiwan High Speed Rail trains for fifteen years (2007–2022) while completing his Ph.D. in Art Creation and Theory at Tainan National University of the Arts (2021).",
